@@ -1,0 +1,5 @@
+# ignorando a pasta node modulesgit initcle
+node_modules
+
+# ignorando um arquivo
+test.txt
